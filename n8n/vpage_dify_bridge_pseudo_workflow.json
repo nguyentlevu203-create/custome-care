@@ -1,0 +1,42 @@
+{
+  "name": "HH Vpage Dify Bridge - Pseudo Workflow",
+  "nodes": [
+    {
+      "name": "Cron",
+      "type": "n8n-nodes-base.cron",
+      "notes": "Run every 1 minute"
+    },
+    {
+      "name": "Vpage List Conversations",
+      "type": "n8n-nodes-base.httpRequest",
+      "notes": "POST /conversation/list"
+    },
+    {
+      "name": "Vpage Get Messages",
+      "type": "n8n-nodes-base.httpRequest",
+      "notes": "POST /conversation/messages"
+    },
+    {
+      "name": "Dify Chat Message",
+      "type": "n8n-nodes-base.httpRequest",
+      "notes": "POST /chat-messages"
+    },
+    {
+      "name": "Guardrail Function",
+      "type": "n8n-nodes-base.function",
+      "notes": "Check banned phrases and escalation keywords"
+    },
+    {
+      "name": "Vpage Reply",
+      "type": "n8n-nodes-base.httpRequest",
+      "notes": "POST /conversation/reply if pass"
+    },
+    {
+      "name": "Create Ticket/Alert",
+      "type": "n8n-nodes-base.httpRequest",
+      "notes": "Alert CSKH Lead if blocked"
+    }
+  ],
+  "connections": {},
+  "notes": "Pseudo workflow map. Use docs/VPAGE_DIFY_MAPPING.md for endpoint details."
+}

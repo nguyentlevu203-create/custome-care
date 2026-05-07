@@ -1,0 +1,11 @@
+keyword,issue_type,severity,assigned_team
+ngứa,complaint_irritation,critical,CSKH Lead
+rát,complaint_irritation,critical,CSKH Lead
+dị ứng,complaint_irritation,critical,CSKH Lead
+kích ứng,complaint_irritation,critical,CSKH Lead
+bé bị,baby_sensitive_case,critical,CSKH Lead
+hàng giả,counterfeit,high,Trade
+hoàn tiền,refund_request,high,CSKH Lead
+bồi thường,compensation_request,high,CSKH Lead
+shop khác rẻ hơn,map_violation,high,Trade
+phá giá,map_violation,high,Trade

@@ -1,0 +1,10 @@
+phrase,type,note
+điều trị,medical,Không claim điều trị
+chữa bệnh,medical,Không claim y tế
+trị mụn,medical,Không claim y tế
+trắng da,cosmetic_overclaim,Không dùng claim làm trắng
+chemical-free,overclaim,Không dùng
+100% hữu cơ,overclaim,Không claim toàn dòng
+sulfate-free,conditional,Chỉ dùng nếu SKU có xác nhận
+sample,sku,Không tự tạo SKU sample
+mini size,sku,Không tự tạo SKU mini
